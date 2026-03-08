@@ -1,0 +1,21 @@
+{
+    "dataset_name": "Lithuania Primary Enrollment and GDP (2001-2020)",
+    "description": "A merged dataset tracking education and economic trends in Lithuania.",
+    "attributes": [
+        {
+            "column": "Year",
+            "type": "Integer",
+            "meaning": "The calendar year of the recorded data point."
+        },
+        {
+            "column": "Primary Enrollment",
+            "type": "Float",
+            "meaning": "Total number of students enrolled in primary education (World Bank Indicator)."
+        },
+        {
+            "column": "GDP",
+            "type": "Float",
+            "meaning": "Gross Domestic Product in current US dollars."
+        }
+    ]
+}
